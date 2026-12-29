@@ -1,18 +1,18 @@
 {
-    "version":  "1.0.1",
-    "buildNumber":  2,
-    "releaseNotes":  "Added integrated automatic updates for Android and Windows via GitHub Releases, with SHA-256 verification, accessible progress announcements for NVDA and TalkBack, manual Check for updates in Settings, Android FileProvider installer handoff, and safe Windows installer launch preserving all user data.",
-    "publishedAt":  "2026-12-29T17:40:59Z",
+    "version":  "1.0.2",
+    "buildNumber":  3,
+    "releaseNotes":  "Updated GitHub release feed to rupeshkrishnajadhav; added compulsory Firebase email/password authentication with email verification, online account checks, and read-only Account section (Name, Email, Phone Number); upgraded Word Spelling Practice and Choose Words to Practise to character-by-character validation with automatic deletion of wrong letters, expected letter repeat, and automatic advance to the next word.",
+    "publishedAt":  "2026-12-29T19:32:10Z",
     "android":  {
-                    "url":  "https://github.com/rupesh7400/rj-spelling-master-releases/releases/download/v1.0.1/RJ_Spelling_Master_1.0.1.apk",
-                    "sha256":  "1a9a46ecd33cb95a089a53963611bbdfbffaf6d256d154de8b682ee2c36e179e",
-                    "size":  203413393,
+                    "url":  "https://github.com/rupeshkrishnajadhav/rj-spelling-master-releases/releases/download/v1.0.2/RJ_Spelling_Master_1.0.2.apk",
+                    "sha256":  "59348bd57c19e9fe46e7e100a8ddd38f65b19f12e0cc152f4bdf536c99c1b746",
+                    "size":  203692349,
                     "minBuild":  1
                 },
     "windows":  {
-                    "url":  "https://github.com/rupesh7400/rj-spelling-master-releases/releases/download/v1.0.1/RJ_Spelling_Master_Setup_1.0.1.exe",
-                    "sha256":  "2b54f98d17b7dd10452fc2928003b4aef44cca0f0c480b786c164adf21d924d8",
-                    "size":  156152566,
+                    "url":  "https://github.com/rupeshkrishnajadhav/rj-spelling-master-releases/releases/download/v1.0.2/RJ_Spelling_Master_Setup_1.0.2.exe",
+                    "sha256":  "f5bbc79d1516a8f1fb1ca12e877aa40d5f8369795f91c0d3998d309bd03772ac",
+                    "size":  155940872,
                     "minBuild":  1
                 }
 }

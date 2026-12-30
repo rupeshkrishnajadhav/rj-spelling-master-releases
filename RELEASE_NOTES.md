@@ -1,12 +1,12 @@
-# RJ Spelling Master v1.0.4
+# RJ Spelling Master v1.0.5
 
-Fixed Spell one letter at a time across Word Spelling Practice, Categories, Paragraph Dictation, and Typing Speed Test (speaks only one character at a time and pronounces the word first only when Pronounce before spelling is ON). Removed dictionary information and credits from Settings. Removed duplicate UI elements across Dashboard and Backup. Expanded VoiceGuide focus announcements and polished Typing, Backup, and Help screens.
+Fixed blank/grey canvas crash on Android Word Spelling Practice (safe tile width clamping and responsive stage header Wrap). Masked spoken letters as dots until typed when Spell one letter at a time is ON. Added brief full-screen centered letter flash animation on TTS letter speech across Word, Dictation, and Typing modes. Fixed Pronounce word before spelling startup/session sync. Increased default session size from 10 to 50 words across Word Practice and Choose Words to Practise.
 
 ## Downloads
-- **Android APK:** `RJ_Spelling_Master_1.0.4.apk` (194.33 MB)
-  - SHA-256: `7b721e36323620e0c26628c10d14f77b9ce66ea3407e39d29059f8149dc0d684`
-- **Windows Installer (x64):** `RJ_Spelling_Master_Setup_1.0.4.exe` (148.86 MB)
-  - SHA-256: `42b00fc72a5db0a2341ce7d5e39b60e8a9024e49ff83615f08b855eef9438b2c`
+- **Android APK:** `RJ_Spelling_Master_1.0.5.apk` (194.35 MB)
+  - SHA-256: `ca30a05de737dc63b6c3cfb8660202518f84d059d09463fcb11a68a0413f2bc2`
+- **Windows Installer (x64):** `RJ_Spelling_Master_Setup_1.0.5.exe` (148.91 MB)
+  - SHA-256: `95be670a2a659b5c82c301eb2a2ff45b49be1e356a7062a29e3d999f271afdc6`
 
 ## Integrity & Data Safety
 - In-app updates automatically verify SHA-256 checksums before opening the official Android or Windows installer.
